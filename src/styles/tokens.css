@@ -1,0 +1,112 @@
+:root {
+  /* Palette — calm clinical / civic stationery (Light) */
+  --bg: #FAF9F6;
+  --surface: #FFFFFF;
+  --surface-subtle: #F2F4F5;
+  --surface-active: #E7ECEF;
+  --outer-bg: #EEF1F4;
+  --border: #D4DCE2;
+  --border-strong: #B5C1CA;
+
+  --ink: #14191F;
+  --ink-secondary: #434E59;
+  --ink-muted: #5C6773;
+
+  --primary: #0F5C5C;
+  --primary-hover: #0A4343;
+  --primary-press: #073333;
+  --primary-soft: #E8F2F2;
+  --primary-ink: #0F5C5C;
+  --primary-border: #C2DDDD;
+  --primary-active: #D7E8E8;
+  --on-primary: #FFFFFF;
+
+  --urgent-bg: #FDF2F2;
+  --urgent-border: #D9A7A7;
+  --urgent-ink: #8B1E1E;
+
+  --caution-bg: #FFF6E5;
+  --caution-border: #C8710A;
+  --caution-ink: #7A3D00;
+
+  --ok-bg: #EDF6F1;
+  --ok-border: #B6D8C5;
+  --ok-ink: #175436;
+  --ok-detail: #1F4E37;
+
+  --badge-covered-bg: #14191F;
+  --badge-covered-ink: #FFFFFF;
+  --badge-covered-border: #14191F;
+
+  --frame-bg: #1C2127;
+  --backdrop: rgba(20, 25, 31, 0.55);
+
+  /* Typography */
+  --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --text-xs: 0.875rem;   /* 14px */
+  --text-sm: 0.9375rem;  /* 15px */
+  --text-base: 1.0625rem;/* 17px */
+  --text-lg: 1.1875rem;  /* 19px */
+  --text-xl: 1.5rem;     /* 24px */
+  --text-2xl: 1.75rem;   /* 28px */
+
+  /* Radii & Spacing */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+
+  /* Layout */
+  --max-w: 520px;
+  --touch-min: 56px;
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --bg: #0F1419;
+  --surface: #171E26;
+  --surface-subtle: #1F2833;
+  --surface-active: #273342;
+  --outer-bg: #0A0E12;
+  --border: #2E3B4B;
+  --border-strong: #46576B;
+
+  --ink: #F1F5F9;
+  --ink-secondary: #B8C4D0;
+  --ink-muted: #8FA0B2;
+
+  --primary: #147A7A;
+  --primary-hover: #106565;
+  --primary-press: #0C4F4F;
+  --primary-soft: #122B2E;
+  --primary-ink: #5EEAD4;
+  --primary-border: #1F5759;
+  --primary-active: #183B3F;
+  --on-primary: #FFFFFF;
+
+  --urgent-bg: #361518;
+  --urgent-border: #8F3238;
+  --urgent-ink: #FECACA;
+
+  --caution-bg: #33240B;
+  --caution-border: #B4690E;
+  --caution-ink: #FDE68A;
+
+  --ok-bg: #112A1F;
+  --ok-border: #276749;
+  --ok-ink: #A7F3D0;
+  --ok-detail: #86EFAC;
+
+  --badge-covered-bg: #000000;
+  --badge-covered-ink: #FFFFFF;
+  --badge-covered-border: #475569;
+
+  --frame-bg: #090C10;
+  --backdrop: rgba(0, 0, 0, 0.72);
+}

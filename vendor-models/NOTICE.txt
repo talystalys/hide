@@ -1,0 +1,5 @@
+blaze_face_short_range.tflite
+Source: Google MediaPipe Models
+URL: https://storage.googleapis.com/mediapipe-models/face_detector/blaze_face_short_range/float16/1/blaze_face_short_range.tflite
+License: Apache License 2.0
+Note: Downloaded for offline self-hosting under Hide's strict Content Security Policy. No runtime requests are made to external servers.

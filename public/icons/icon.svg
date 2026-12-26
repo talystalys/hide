@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Hide">
+  <rect width="512" height="512" rx="108" fill="#0F5C5C"/>
+  <!-- Framing corners -->
+  <path d="M128 192v-48a16 16 0 0 1 16-16h48M320 128h48a16 16 0 0 1 16 16v48M384 320v48a16 16 0 0 1-16 16h-48M192 384h-48a16 16 0 0 1-16-16v-48"
+        fill="none" stroke="#FAF9F6" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Solid redaction bar covering the center -->
+  <rect x="164" y="218" width="184" height="76" rx="14" fill="#FAF9F6"/>
+  <rect x="188" y="242" width="136" height="28" rx="6" fill="#0A4343"/>
+</svg>
